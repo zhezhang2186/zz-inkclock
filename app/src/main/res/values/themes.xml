@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 墨水屏专用：纯黑白极限对比，无半透明、无灰色 -->
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:textColor">@color/fg_dark</item>
+        <item name="android:colorPrimary">@color/fg_dark</item>
+        <item name="android:colorAccent">@color/fg_dark</item>
+        <item name="android:editTextColor">@color/fg_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="dividerColor">@color/fg_dark</item>
+        <item name="overlayBg">@color/bg_dark</item>
+    </style>
+
+    <style name="AppTheme.Light" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:textColor">@color/fg_light</item>
+        <item name="android:colorPrimary">@color/fg_light</item>
+        <item name="android:colorAccent">@color/fg_light</item>
+        <item name="android:editTextColor">@color/fg_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="dividerColor">@color/fg_light</item>
+        <item name="overlayBg">@color/bg_light</item>
+    </style>
+</resources>

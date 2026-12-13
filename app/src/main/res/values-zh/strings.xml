@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">墨水屏时钟</string>
+    <string name="today">今天</string>
+    <string name="loading">加载中</string>
+    <string name="error">错误</string>
+    <string name="feels_label">体感</string>
+    <string name="humid_label">湿度</string>
+    <string name="wind_label">风力</string>
+
+    <string name="w_clearsky">晴</string>
+    <string name="w_fair">少云</string>
+    <string name="w_cloudy">多云</string>
+    <string name="w_fog">雾</string>
+    <string name="w_thunder">雷暴</string>
+    <string name="w_snow_shower">阵雪</string>
+    <string name="w_sleet">雨夹雪</string>
+    <string name="w_snow">雪</string>
+    <string name="w_shower">阵雨</string>
+    <string name="w_rain">雨</string>
+    <string name="w_unknown">未知</string>
+
+    <string name="location_search">位置搜索</string>
+    <string name="location_hint">输入地点名称</string>
+    <string name="btn_search">搜索</string>
+    <string name="btn_gps">当前位置</string>
+    <string name="btn_close">关闭</string>
+    <string name="searching">搜索中…</string>
+    <string name="no_results">无结果</string>
+    <string name="n_results">%d 个结果</string>
+    <string name="search_error">搜索错误</string>
+    <string name="getting_location">获取位置中…</string>
+    <string name="geocoding_error">地理编码错误</string>
+    <string name="location_error">位置错误</string>
+    <string name="geo_error_1">位置权限被拒绝</string>
+    <string name="geo_error_2">无法确定位置</string>
+    <string name="geo_error_3">定位超时</string>
+    <string name="weather_credit">天气：MET Norway (api.met.no) · CC BY 4.0\n位置：Nominatim / OpenStreetMap · ODbL</string>
+
+    <string name="help_title">使用说明</string>
+    <string name="help_body">顶部按钮：明暗切换 / 数字-模拟切换 / 帮助 / 锁定 / 旋转。\n\n数字模式：双击全屏，点击日期打开日历，点击地区名可更改位置。\n\n模拟模式：点击时钟切换刻度样式，点击中心切换指针样式，双击全屏。\n\n原生 Kotlin 实现，不依赖 WebView。</string>
+    <string name="btn_ok">确定</string>
+    <string name="btn_cancel">取消</string>
+    <string name="power_save">省电模式（不显示秒）</string>
+    <string name="reset">重置所有设置</string>
+</resources>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 数字时钟模式 -->
+    <LinearLayout
+        android:id="@+id/digitalContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingTop="56dp"
+        android:paddingBottom="12dp">
+
+        <TextView
+            android:id="@+id/tvClock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="--:--"
+            android:textSize="96sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSeconds"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="--"
+            android:textSize="26sp" />
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:layout_marginTop="8dp">
+
+            <TextView
+                android:id="@+id/tvDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="---- . -- . --"
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/tvLunar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvDay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-------"
+            android:textSize="22sp"
+            android:layout_marginTop="4dp" />
+
+        <View android:layout_width="match_parent" android:layout_marginLeft="24dp" android:layout_marginRight="24dp" android:layout_height="2dp"
+            android:background="?attr/dividerColor"
+            android:layout_marginTop="10dp" />
+
+        <LinearLayout
+            android:id="@+id/weatherRow"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="18dp">
+
+            <LinearLayout android:id="@+id/w0" android:orientation="vertical"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:gravity="center">
+                <TextView android:id="@+id/tvName0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="20sp" />
+                <TextView android:id="@+id/tvTemp0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--°" android:textSize="44sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvIcon0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="26sp" />
+                <TextView android:id="@+id/tvDesc0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="18sp" />
+                <TextView android:id="@+id/tvDetail0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="15sp" />
+            </LinearLayout>
+
+            <View android:layout_width="2dp" android:layout_height="match_parent"
+                android:background="?attr/dividerColor" android:layout_marginLeft="6dp" android:layout_marginRight="6dp" />
+
+            <LinearLayout android:id="@+id/w1" android:orientation="vertical"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:gravity="center">
+                <TextView android:id="@+id/tvName1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="20sp" />
+                <TextView android:id="@+id/tvTemp1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--°" android:textSize="44sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvIcon1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="26sp" />
+                <TextView android:id="@+id/tvDesc1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="18sp" />
+                <TextView android:id="@+id/tvDetail1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="15sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_marginLeft="24dp" android:layout_marginRight="24dp" android:layout_height="2dp"
+            android:background="?attr/dividerColor" android:layout_marginTop="16dp" />
+
+        <LinearLayout
+            android:id="@+id/weeklyRow"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+
+    <!-- 模拟时钟模式（原生 Canvas 绘制） -->
+    <com.example.einkclock.AnalogClockView
+        android:id="@+id/analogClock"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+    <!-- 顶部工具栏 -->
+    <LinearLayout
+        android:id="@+id/toolbar"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:padding="6dp"
+        android:gravity="center_vertical">
+        <Button android:id="@+id/btnTheme" android:layout_width="48dp" android:layout_height="wrap_content" android:text="◐" android:minWidth="48dp" />
+        <Button android:id="@+id/btnMode" android:layout_width="48dp" android:layout_height="wrap_content" android:text="◷" android:minWidth="48dp" />
+        <Button android:id="@+id/btnHelp" android:layout_width="48dp" android:layout_height="wrap_content" android:text="?" android:minWidth="48dp" />
+        <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <Button android:id="@+id/btnPower" android:layout_width="48dp" android:layout_height="wrap_content" android:text="⚡" android:minWidth="48dp" />
+        <Button android:id="@+id/btnRotate" android:layout_width="48dp" android:layout_height="wrap_content" android:text="⟳" android:minWidth="48dp" />
+        <Button android:id="@+id/btnLock" android:layout_width="48dp" android:layout_height="wrap_content" android:text="🔒" android:minWidth="48dp" />
+    </LinearLayout>
+
+    <!-- 日历覆盖层 -->
+    <LinearLayout
+        android:id="@+id/calOverlay"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        android:background="?attr/overlayBg"
+        android:padding="16dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <Button android:id="@+id/calPrev" android:layout_width="48dp" android:layout_height="wrap_content" android:text="‹" />
+            <TextView android:id="@+id/calTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:textSize="22sp" />
+            <Button android:id="@+id/calNext" android:layout_width="48dp" android:layout_height="wrap_content" android:text="›" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/calWeekdays" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" />
+        <GridLayout android:id="@+id/calGrid" android:layout_width="match_parent" android:layout_height="wrap_content" android:columnCount="7" android:layout_marginTop="8dp" />
+    </LinearLayout>
+</FrameLayout>

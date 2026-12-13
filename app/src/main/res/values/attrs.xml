@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Divider / separator color, resolved per theme as a plain color drawable -->
+    <attr name="dividerColor" format="color" />
+    <!-- Calendar overlay background color -->
+    <attr name="overlayBg" format="color" />
+</resources>

@@ -1,0 +1,16 @@
+# Gradle / build artifacts
+.gradle/
+build/
+app/build/
+captures/
+*.iml
+
+# Local configuration & IDE
+.idea/
+local.properties
+.DS_Store
+Thumbs.db
+
+# Signing keys — never commit
+*.jks
+*.keystore

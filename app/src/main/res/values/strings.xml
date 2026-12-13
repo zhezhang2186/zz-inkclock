@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">E-Ink Clock</string>
+    <string name="today">Today</string>
+    <string name="loading">Loading</string>
+    <string name="error">Error</string>
+    <string name="feels_label">Feels</string>
+    <string name="humid_label">Humid</string>
+    <string name="wind_label">Wind</string>
+
+    <string name="w_clearsky">Clear</string>
+    <string name="w_fair">Fair</string>
+    <string name="w_cloudy">Cloudy</string>
+    <string name="w_fog">Fog</string>
+    <string name="w_thunder">Thunderstorm</string>
+    <string name="w_snow_shower">Snow shower</string>
+    <string name="w_sleet">Sleet</string>
+    <string name="w_snow">Snow</string>
+    <string name="w_shower">Shower</string>
+    <string name="w_rain">Rain</string>
+    <string name="w_unknown">Unknown</string>
+
+    <string name="location_search">Location search</string>
+    <string name="location_hint">Enter a place name</string>
+    <string name="btn_search">Search</string>
+    <string name="btn_gps">My location</string>
+    <string name="btn_close">Close</string>
+    <string name="searching">Searching…</string>
+    <string name="no_results">No results</string>
+    <string name="n_results">%d results</string>
+    <string name="search_error">Search error</string>
+    <string name="getting_location">Locating…</string>
+    <string name="geocoding_error">Geocoding error</string>
+    <string name="location_error">Location error</string>
+    <string name="geo_error_1">Location permission denied</string>
+    <string name="geo_error_2">Location unavailable</string>
+    <string name="geo_error_3">Location timeout</string>
+    <string name="weather_credit">Weather: MET Norway (api.met.no) · CC BY 4.0\nLocation: Nominatim / OpenStreetMap · ODbL</string>
+
+    <string name="help_title">Help</string>
+    <string name="help_body">Top buttons: theme / digital-analog / help / lock / rotate.\n\nDigital mode: double-tap for fullscreen, tap date for calendar, tap a location name to change it.\n\nAnalog mode: tap clock to cycle tick styles, tap center to cycle hands, double-tap for fullscreen.\n\nNative Kotlin version — no WebView.</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="power_save">Power-saving (no seconds)</string>
+    <string name="reset">Reset all settings</string>
+</resources>
